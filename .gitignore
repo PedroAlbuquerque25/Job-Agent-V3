@@ -1,0 +1,22 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# --- Banco de Dados ---
+*.db
+*.sqlite3
+jobs_export.csv
+
+# --- Arquivos Pessoais e Resultados ---
+# Protege seu currículo e os relatórios gerados
+*.pdf
+applications/
+outputs/
+
+# --- Sistema (macOS) ---
+.DS_Store
