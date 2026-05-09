@@ -1,31 +1,35 @@
 # 🚀 Job Agent V3
 
-AI-powered LinkedIn job automation agent that transforms job hunting into a data-driven workflow using web scraping, CV analysis, and local LLMs.
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Active-success)
+
+AI-powered job search automation system that combines LinkedIn scraping, CV analysis, and local LLMs to optimize job applications at scale.
 
 ---
 
-# 🎯 Project Goal
+## 🎯 Project Goal
 
-Build a scalable AI-assisted workflow that helps candidates:
+Build an AI-assisted workflow that helps job seekers:
 
-- Find better job opportunities faster
-- Prioritize high-fit applications
-- Reduce repetitive application work
-- Make job searching measurable and strategic
+- Identify high-fit opportunities faster
+- Automate repetitive application tasks
+- Prioritize applications using compatibility scoring
+- Make career decisions using data
 
 ---
 
-## 📊 Workflow
+## 🔄 Workflow
 
 ```text
 LinkedIn Jobs
-↓
+      ↓
 Selenium Scraping
-↓
+      ↓
 CV Matching & Scoring
-↓
-AI Optimization with Ollama
-↓
+      ↓
+AI Optimization (Ollama)
+      ↓
 Ready-to-Apply Reports
 ```
 
@@ -33,15 +37,15 @@ Ready-to-Apply Reports
 
 ## ✨ Core Features
 
-- Scrapes **REAL LinkedIn jobs** using Selenium
-- Matches opportunities against your PDF CV
-- Calculates compatibility scores (0–100%)
-- Generates AI-powered:
+- Scrapes **real LinkedIn jobs** using Selenium
+- Analyzes compatibility against a PDF CV
+- Generates job fit scores (0–100%)
+- Creates AI-powered:
   - Professional summaries
   - Skills alignment
   - Tailored cover letters
 - Stores results locally using SQLite
-- Exports reports for fast applications
+- Exports ready-to-use application reports
 
 ---
 
@@ -51,7 +55,7 @@ Ready-to-Apply Reports
 |---|---|
 | Automation | Selenium, WebDriver Manager |
 | AI / LLM | Ollama, LLaMA 3.1 |
-| Data | Pandas, SQLite, PyPDF2 |
+| Data Processing | Pandas, SQLite, PyPDF2 |
 | Language | Python 3.10+ |
 
 ---
@@ -60,7 +64,7 @@ Ready-to-Apply Reports
 
 - Google Chrome installed
 - Ollama installed and running
-- Local model downloaded
+- Local LLM downloaded
 
 ```bash
 ollama pull llama3.1
@@ -70,7 +74,7 @@ ollama pull llama3.1
 
 ## 🚀 Quick Start
 
-### Clone Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/PedroAlbuquerque25/Job-Agent-V3.git
@@ -78,15 +82,19 @@ git clone https://github.com/PedroAlbuquerque25/Job-Agent-V3.git
 cd Job-Agent-V3
 ```
 
-### Install Dependencies
+---
+
+### 2. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Add Your CV
+---
 
-Place your CV in the root directory:
+### 3. Add Your CV
+
+Place your CV in the project root directory:
 
 ```text
 PEDRO_ALBUQUERQUE.pdf
@@ -94,10 +102,44 @@ PEDRO_ALBUQUERQUE.pdf
 
 Or update the file path in the configuration.
 
-### Run the Agent
+---
+
+### 4. Start Ollama
+
+```bash
+ollama serve
+```
+
+---
+
+### 5. Run the Agent
 
 ```bash
 python main_selenium_v2.py
+```
+
+---
+
+## 📊 Example Results
+
+Recent execution output:
+
+- **20 LinkedIn jobs scraped**
+- **5 high-fit roles identified**
+- **70% match** → Data Analyst @ Crossing Hurdles
+- **62% match** → Azure Data Analyst @ CGI
+- **~45 minutes saved** per application
+
+Example pipeline:
+
+```text
+20 jobs found
+↓
+5 qualified matches
+↓
+5 AI-optimized reports
+↓
+Applications ready for submission
 ```
 
 ---
@@ -120,6 +162,36 @@ python main_selenium_v2.py
 
 ---
 
+## 🔧 Common Issues
+
+### ChromeDriver Not Found
+
+```bash
+brew install chromedriver
+```
+
+---
+
+### Ollama Not Running
+
+```bash
+ollama serve
+```
+
+Run in a separate terminal window.
+
+---
+
+### No Jobs Found
+
+Try demo mode:
+
+```bash
+python main_fixed.py
+```
+
+---
+
 ## 📈 Roadmap
 
 - [ ] Multi-language CV analysis
@@ -138,3 +210,15 @@ Data Scientist | Data Analyst
 
 - GitHub: https://github.com/PedroAlbuquerque25
 - LinkedIn: https://www.linkedin.com/in/phaa/
+
+---
+
+## 📝 License
+
+MIT License — free to use and modify.
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider starring the repository.
